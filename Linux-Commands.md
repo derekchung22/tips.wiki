@@ -1,3 +1,6 @@
+## Copy directory
+cp -avr /tmp/source /tmp/target
+
 ## Count files in directory
 ls folder -l | wc -l
 
