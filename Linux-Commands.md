@@ -2,8 +2,8 @@
 cp -avr /tmp/source /tmp/target
 
 ## Copy remotely
-$ scp -i osp-melbourne-1-activebatch-svx-production-private-key.pem  pubsql.tar  activebatch@10.10.0.51:/home/activebatch/testing/pubsql.tar<br>
-$ scp -rp -i osp-melbourne-1-activebatch-svx-production-private-key.pem 10.10.0.51:/data/scripts/greenplum/   /d/Derek/greenplum/
+$ scp -i osp-xxx-private-key.pem  source_file  remote_server_name@remote_server_ip:target_file<br>
+$ scp -rp -i osp-xxx-private-key.pem remote_server_name@remote_server_ip:source_folder   target_folder
 
 ## Count files in directory
 ls folder -l | wc -l
