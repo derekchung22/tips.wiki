@@ -8,6 +8,19 @@ $ scp -rp -i osp-xxx-private-key.pem remote_server_name@remote_server_ip:source_
 ## Count files in directory
 ls folder -l | wc -l
 
+## Split variable into parts
+$ cat derektest.sh<br>
+#!/bin/bash<br>
+tname='ctx.mytable'<br>
+echo ${tname}<br>
+echo ${tname%.*}<br>
+echo ${tname##*.}<br>
+<br><br>
+$ sh derektest.sh<br>
+ctx.mytable<br>
+ctx<br>
+mytable
+
 ## Remove directory with contents
 rm -rf  directory_name
 
