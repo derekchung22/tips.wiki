@@ -13,7 +13,7 @@ $ cat derektest.sh<br>
 #!/bin/bash<br>
 tname='ctx.mytable'<br>
 echo ${tname}<br>
-echo ${tname%.*}<br>
+echo ${tname%.\*}<br>
 echo ${tname##*.}<br>
 <br>
 $ sh derektest.sh<br>
