@@ -15,7 +15,7 @@ tname='ctx.mytable'<br>
 echo ${tname}<br>
 echo ${tname%.*}<br>
 echo ${tname##*.}<br>
-<br><br>
+<br>
 $ sh derektest.sh<br>
 ctx.mytable<br>
 ctx<br>
