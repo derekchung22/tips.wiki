@@ -1,8 +1,8 @@
 ## Fresh Start
-To ready an environment to use GitHub,
-$ git clone https://github.customerlabs.com.au/iagcl/ActiveBatch-EDH-Repo
-$ cd ActiveBatch-EDH-Repo/
-$ git remote add upstream https://github.customerlabs.com.au/iagcl/ActiveBatch-EDH-Repo
+To ready an environment to use GitHub,<br>
+$ git clone https://github.customerlabs.com.au/iagcl/ActiveBatch-EDH-Repo<br>
+$ cd ActiveBatch-EDH-Repo/<br>
+$ git remote add upstream https://github.customerlabs.com.au/iagcl/ActiveBatch-EDH-Repo<br><br>
 
 ## Create and checkout branch
 git checkout -b "branch_name"
