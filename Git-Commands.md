@@ -26,3 +26,5 @@ $ git checkout -f
 
 ## Remove commits from pull request
 `$ git checkout <branch>`   #Checkout the desired branch<br>
+`$ git revert <commit>`    # Undo the desired commit<br>
+`$ git push origin <branch>`    # Update the remote with the undo of the code<br>
