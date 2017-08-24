@@ -25,11 +25,6 @@ $git rebase upstream/master
 $ git checkout -f
 
 ## Remove commits from pull request
-# Checkout the desired branch
-$ git checkout <branch>
-
-# Undo the desired commit
-$ git revert <commit>
-
-# Update the remote with the undo of the code
-$ git push origin <branch>
+$ git checkout <branch>      #Checkout the desired branch
+$ git revert <commit>    # Undo the desired commit
+$ git push origin <branch>    # Update the remote with the undo of the code
