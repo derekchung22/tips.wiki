@@ -23,3 +23,13 @@ $git rebase upstream/master
 
 ## Undo local changes
 $ git checkout -f
+
+## Remove commits from pull request
+# Checkout the desired branch
+$ git checkout <branch>
+
+# Undo the desired commit
+$ git revert <commit>
+
+# Update the remote with the undo of the code
+$ git push origin <branch>
