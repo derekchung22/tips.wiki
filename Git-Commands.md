@@ -7,6 +7,12 @@ $ git remote add upstream https://github.customerlabs.com.au/iagcl/ActiveBatch-E
 ## Create and checkout branch
 git checkout -b "branch_name"
 
+## Change file mode
+$ git update-index --chmod=+x  export_sas_policy_table.sh
+
+## Check file mode at Git
+$ git ls-files --stage
+
 ## Push local changes to master
 $ cd folder_to_push<br>
 $ git add *<br>
