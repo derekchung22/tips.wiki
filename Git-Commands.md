@@ -22,13 +22,13 @@ $git fetch --all<br>
 $git rebase upstream/master
 
 ## Remove commits from pull request
-'$ git checkout -f`   # undo local changes<br>
-'$ git checkout <branch>`   #Checkout the desired branch<br>
-'$ git revert <commit>`    # Undo the desired commit<br>
-'$ git push origin <branch>`    # Update the remote with the undo of the code<br>
+`$ git checkout -f`   # undo local changes<br>
+`$ git checkout <branch>`   #Checkout the desired branch<br>
+`$ git revert <commit>`    # Undo the desired commit<br>
+`$ git push origin <branch>`    # Update the remote with the undo of the code<br>
 
 ## Change file mode
-$ git update-index --chmod=+x  export_sas_policy_table.sh
+$ git update-index --chmod=+x  file_to_change.sh
 
 ## Check file mode at Git
 $ git ls-files --stage
