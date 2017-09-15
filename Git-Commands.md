@@ -7,12 +7,6 @@ $ git remote add upstream https://github.customerlabs.com.au/iagcl/ActiveBatch-E
 ## Create and checkout branch
 git checkout -b "branch_name"
 
-## Change file mode
-$ git update-index --chmod=+x  export_sas_policy_table.sh
-
-## Check file mode at Git
-$ git ls-files --stage
-
 ## Push local changes to master
 $ cd folder_to_push<br>
 $ git add *<br>
@@ -28,7 +22,14 @@ $git fetch --all<br>
 $git rebase upstream/master
 
 ## Remove commits from pull request
-`$ git checkout -f`   # undo local changes<br>
-`$ git checkout <branch>`   #Checkout the desired branch<br>
-`$ git revert <commit>`    # Undo the desired commit<br>
-`$ git push origin <branch>`    # Update the remote with the undo of the code<br>
+$ git checkout -f`   # undo local changes<br>
+$ git checkout <branch>`   #Checkout the desired branch<br>
+$ git revert <commit>`    # Undo the desired commit<br>
+$ git push origin <branch>`    # Update the remote with the undo of the code<br>
+
+## Change file mode
+$ git update-index --chmod=+x  export_sas_policy_table.sh
+
+## Check file mode at Git
+$ git ls-files --stage
+
