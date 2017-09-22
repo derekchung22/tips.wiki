@@ -37,4 +37,6 @@ tar -xf zip_filename.tar
 ## Zip file
 tar -cvf  zip_filename.tar  folder_to_zip
 
+## Host name of machine
+$ hostname
 
